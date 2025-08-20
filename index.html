@@ -1,0 +1,912 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMMAT-LOGIS CI | Immatriculation de véhicules et motos en Côte d'Ivoire</title>
+         <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero {
+            background: linear-gradient(rgba(20, 19, 26, 0.7), rgba(17, 15, 20, 0.7)), url('https://images.unsplash.com/photo-1494972308805-463d61949b12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1473&q=80');
+            background-size: cover;
+            background-position: center;
+                }
+        
+        .service-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-left-color: #2563eb;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .animate-pulse-custom {
+            animation: pulse-custom 3s infinite;
+        }
+        
+        @keyframes pulse-custom {
+            0%, 100% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.8;
+            }
+        }
+        
+        .badge {
+            animation: bounce 2s infinite;
+        }
+        
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(-5%);
+                animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+            }
+            50% {
+                transform: translateY(0);
+                animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Top Bar -->
+    <div class="bg-blue-800 text-white text-sm py-2 px-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <div class="flex items-center">
+                    <i class="fas fa-phone-alt mr-2"></i>
+                    <span>+225 07 69 05 94 67</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-envelope mr-2"></i>
+                    <span>immatlogis@gmail.com</span>
+                </div>
+            </div>
+            <div class="hidden md:flex items-center space-x-4">
+                <span>Ouvert du Lundi au Vendredi: 8h-17h</span>
+                <div class="flex space-x-2">
+                    <a href="#" class="hover:text-blue-200"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-blue-200"><i class="fab fa-whatsapp"></i></a>
+                    <a href="#" class="hover:text-blue-200"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <div class="bg-blue-600 text-white p-2 rounded-lg mr-3">
+                    <i class="fas fa-car text-2xl"></i>
+                </div>
+                <h1 class="text-2xl font-bold text-blue-800">IMMAT-LOGIS</h1>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#accueil" class="text-blue-800 font-medium hover:text-blue-600 transition">Accueil</a>
+                <a href="#services" class="text-gray-700 font-medium hover:text-blue-600 transition">Services</a>
+                <a href="#avantages" class="text-gray-700 font-medium hover:text-blue-600 transition">Avantages</a>
+                <a href="#tarifs" class="text-gray-700 font-medium hover:text-blue-600 transition">Tarifs</a>
+                <a href="#contact" class="text-gray-700 font-medium hover:text-blue-600 transition">Contact</a>
+            </nav>
+            
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-blue-800 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+              <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white py-4 px-4 shadow-lg">
+            <a href="#accueil" class="block py-2 text-blue-800 font-medium">Accueil</a>
+            <a href="#services" class="block py-2 text-gray-700 font-medium">Services</a>
+            <a href="#avantages" class="block py-2 text-gray-700 font-medium">Avantages</a>
+            <a href="#tarifs" class="block py-2 text-gray-700 font-medium">Tarifs</a>
+            <a href="#contact" class="block py-2 text-gray-700 font-medium">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero text-white py-20 md:py-32">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl">
+                <div class="bg-blue-600 text-white text-sm font-bold px-4 py-1 rounded-full inline-flex items-center mb-4">
+                    <span class="mr-2">Expert en immatriculation</span>
+                    <i class="fas fa-badge-check"></i>
+                </div>
+              
+            
+                                      <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">Immatriculation rapide de vos véhicules et motos</h1>
+                <p class="text-xl mb-8">Nous simplifions toutes les démarches administratives pour l'immatriculation de votre véhicule neuf ou d'occasion et de moto en Côte d'Ivoire.</p>
+                  
+                
+                <div class="row">
+                    <div class="column">
+                     <img src="moto/voiture.jpg" alt="voiture" class="centerimage"width=400>
+                    </div>
+                </div>
+
+                               <div class="column">
+                     <img src="moto/moto.jpg" alt="moto" class="centerimage"width=400> 
+                    </div>     
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105 flex items-center justify-center">
+                        <i class="fas fa-phone-alt mr-2"></i> Contactez-nous
+                    </a>
+                    <a href="#services" class="bg-white hover:bg-gray-100 text-blue-800 font-bold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105 flex items-center justify-center">
+                        <i class="fas fa-list-ul mr-2"></i> Nos Services
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-12 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="flex items-start">
+                    <div class="bg-blue-100 p-3 rounded-full text-blue-600 mr-4">
+                        <i class="fas fa-bolt text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Rapidité</h3>
+                        <p class="text-gray-600">Délais d'exécution rapides pour toutes vos démarches d'immatriculation.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-blue-100 p-3 rounded-full text-blue-600 mr-4">
+                        <i class="fas fa-shield-alt text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Sécurité</h3>
+                        <p class="text-gray-600">Documents sécurisés et conformes à la réglementation en vigueur.</p>
+                    </div>
+                </div>
+                <div class="flex items-start">
+                    <div class="bg-blue-100 p-3 rounded-full text-blue-600 mr-4">
+                        <i class="fas fa-headset text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Assistance</h3>
+                        <p class="text-gray-600">Accompagnement personnalisé à chaque étape de votre démarche.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Nos Services</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Découvrez notre gamme complète de services pour l'immatriculation de vos véhicules et motos</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white rounded-lg p-6 border border-gray-100">
+                    <div class="text-blue-600 mb-4 text-4xl">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Immatriculation Véhicules</h3>
+                    <p class="text-gray-600 mb-4">Nous gérons toutes les démarches pour l'immatriculation de votre véhicule neuf ou d'occasion.</p>
+                    <ul class="text-gray-600 space-y-2 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Carte grise</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Plaques d'immatriculation</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Certificat de conformité</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-blue-600 font-medium inline-flex items-center hover:text-blue-800">
+                        En savoir plus <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="service-card bg-white rounded-lg p-6 border border-gray-100">
+                    <div class="text-blue-600 mb-4 text-4xl">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Immatriculation Moto</h3>
+                    <p class="text-gray-600 mb-4">Service spécialisé pour l'immatriculation de votre moto neuve ou d'occasion.</p>
+                    <ul class="text-gray-600 space-y-2 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Carte grise moto</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Plaques moto</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Vignette</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-blue-600 font-medium inline-flex items-center hover:text-blue-800">
+                        En savoir plus <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="service-card bg-white rounded-lg p-6 border border-gray-100">
+                    <div class="text-blue-600 mb-4 text-4xl">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-800 mb-3">Changement de Propriétaire</h3>
+                    <p class="text-gray-600 mb-4">Nous facilitons le transfert de propriété de votre véhicule ou moto.</p>
+                    <ul class="text-gray-600 space-y-2 mb-6">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Transfert de carte grise</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Mise à jour des informations</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-green-500 mt-1 mr-2"></i>
+                            <span>Suivi du dossier</span>
+                        </li>
+                    </ul>
+                    <a href="#contact" class="text-blue-600 font-medium inline-flex items-center hover:text-blue-800">
+                        En savoir plus <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="py-16 bg-blue-800 text-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Notre Processus en 4 Étapes</h2>
+                <div class="w-24 h-1 bg-white mx-auto mb-6"></div>
+                <p class="max-w-2xl mx-auto">Comment nous vous accompagnons dans vos démarches d'immatriculation</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-700 w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+                    <h3 class="text-xl font-bold mb-2">Contact</h3>
+                    <p>Vous nous contactez avec les détails de votre demande</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-700 w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+                    <h3 class="text-xl font-bold mb-2">Analyse</h3>
+                    <p>Nous étudions votre dossier et vous conseillons</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-700 w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+                    <h3 class="text-xl font-bold mb-2">Traitement</h3>
+                    <p>Nous effectuons toutes les démarches nécessaires</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-blue-700 w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">4</div>
+                    <h3 class="text-xl font-bold mb-2">Livraison</h3>
+                    <p>Nous vous remettons vos documents finaux</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages Section -->
+    <section id="avantages" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center">
+                <div class="lg:w-1/2 mb-10 lg:mb-0 lg:pr-10">
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1511&q=80" alt="Avantages IMMAT-LOGIS" class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-6">Pourquoi choisir IMMAT-LOGIS CI ?</h2>
+                    <div class="w-24 h-1 bg-blue-600 mb-6"></div>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-clock text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Gain de temps</h4>
+                                <p class="text-gray-600">Évitez les files d'attente et les démarches chronophages. Nous nous chargeons de tout.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-check-circle text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Expertise</h4>
+                                <p class="text-gray-600">Notre équipe maîtrise parfaitement les procédures et réglementations en vigueur.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-lock text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Sécurité</h4>
+                                <p class="text-gray-600">Vos documents sont traités avec la plus grande confidentialité et sécurité.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-headset text-blue-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-800 text-lg">Accompagnement</h4>
+                                <p class="text-gray-600">Un conseiller dédié vous guide à chaque étape de votre démarche.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="tarifs" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Nos Tarifs</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Des tarifs transparents et compétitifs pour tous vos besoins d'immatriculation</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Plan 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-200">
+                    <div class="bg-blue-800 text-white py-4 px-6">
+                        <h3 class="text-xl font-bold">Immatriculation Voiture</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-3xl font-bold text-blue-800 mb-4">À partir de 150.000 FCFA</div>
+                        <ul class="text-gray-600 space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Carte grise originale</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Plaques d'immatriculation</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Certificat de conformité</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Délai: 7-14 jours ouvrables</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition">
+                            Demander un devis
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Plan 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden border-2 border-blue-600 transform scale-105">
+                    <div class="bg-blue-600 text-white py-4 px-6">
+                        <h3 class="text-xl font-bold">Immatriculation Moto</h3>
+                        <div class="badge bg-yellow-400 text-blue-800 text-xs font-bold px-2 py-1 rounded-full inline-block mt-2">POPULAIRE</div>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-3xl font-bold text-blue-800 mb-4">À partir de 100.000 FCFA</div>
+                        <ul class="text-gray-600 space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Carte grise moto</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Plaques moto</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Certificat de conformité</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Délai: 2-4 jours ouvrables</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition">
+                            Demander un devis
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Plan 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden border border-gray-200">
+                    <div class="bg-blue-800 text-white py-4 px-6">
+                        <h3 class="text-xl font-bold">Changement Propriétaire</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-3xl font-bold text-blue-800 mb-4">À partir de 75.000 FCFA</div>
+                        <ul class="text-gray-600 space-y-3 mb-6">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Transfert de carte grise</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Mise à jour des informations</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Suivi du dossier</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Délai: 7-14 ouvrables</span>
+                            </li>
+                        </ul>
+                        <a href="#contact" class="block text-center bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition">
+                            Demander un devis
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-8">
+                <p class="text-gray-600">* Les tarifs peuvent varier en fonction des spécificités de votre dossier.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Nos Clients Témoignent</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Découvrez ce que nos clients disent de nos services</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4">
+                            <i class="fas fa-user text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Kouamé Y.</h4>
+                            <p class="text-gray-500 text-sm">Abidjan</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"J'ai fait immatriculer ma voiture avec IMMAT-LOGIS et tout s'est passé très rapidement. Je recommande vivement leurs services."</p>
+                    <div class="mt-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4">
+                            <i class="fas fa-user text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Aïcha T.</h4>
+                            <p class="text-gray-500 text-sm">Yamoussoukro</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Service professionnel et réactif. J'ai économisé beaucoup de temps et d'énergie pour l'immatriculation de ma moto."</p>
+                    <div class="mt-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-6 rounded-lg shadow-md">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4">
+                            <i class="fas fa-user text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold">Jean-Paul D.</h4>
+                            <p class="text-gray-500 text-sm">Bouaké</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Le transfert de propriété de mon véhicule a été géré avec efficacité. Un service sérieux que je recommande."</p>
+                    <div class="mt-4 text-yellow-400">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-blue-800 mb-4">Questions Fréquentes</h2>
+                <div class="w-24 h-1 bg-blue-600 mx-auto mb-6"></div>
+                <p class="text-gray-600 max-w-2xl mx-auto">Trouvez des réponses aux questions les plus posées sur nos services</p>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-4">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <button class="faq-question flex justify-between items-center w-full text-left font-bold text-gray-800">
+                        <span>Quels documents sont nécessaires pour immatriculer un véhicule ?</span>
+                        <i class="fas fa-chevron-down text-blue-600"></i>
+                    </button>
+                    <div class="faq-answer mt-4 text-gray-600 hidden">
+                        <p>Les documents généralement requis sont :</p>
+                        <ul class="list-disc pl-5 mt-2 space-y-1">
+                            <li>Facture originale du véhicule</li>
+                            <li>Certificat de conformité</li>
+                            <li>Quitus fiscal</li>
+                            <li>Copie de la pièce d'identité du propriétaire</li>
+                            <li>Justificatif de domicile</li>
+                        </ul>
+                        <p class="mt-2">Nous pouvons vous aider à constituer votre dossier si des documents manquent.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <button class="faq-question flex justify-between items-center w-full text-left font-bold text-gray-800">
+                        <span>Combien de temps prend le processus d'immatriculation ?</span>
+                        <i class="fas fa-chevron-down text-blue-600"></i>
+                    </button>
+                    <div class="faq-answer mt-4 text-gray-600 hidden">
+                        <p>Le délai varie en fonction du type de véhicule et de la complétude du dossier :</p>
+                        <ul class="list-disc pl-5 mt-2 space-y-1">
+                            <li>Voitures : 14 à 20 jours ouvrables</li>
+                            <li>Motos : 7 à 14 jours ouvrables</li>
+                            <li>Changement de propriétaire : 3 à 5 jours ouvrables</li>
+                        </ul>
+                        <p class="mt-2">Nous faisons tout notre possible pour accélérer le processus.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <button class="faq-question flex justify-between items-center w-full text-left font-bold text-gray-800">
+                        <span>Puis-je immatriculer un véhicule d'occasion importé ?</span>
+                        <i class="fas fa-chevron-down text-blue-600"></i>
+                    </button>
+                    <div class="faq-answer mt-4 text-gray-600 hidden">
+                        <p>Oui, nous traitons également les immatriculations de véhicules d'occasion importés. Les documents requis peuvent varier selon l'origine du véhicure et son âge. Contactez-nous pour une évaluation précise de votre dossier.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <button class="faq-question flex justify-between items-center w-full text-left font-bold text-gray-800">
+                        <span>Quelle est la validité de la carte grise ?</span>
+                        <i class="fas fa-chevron-down text-blue-600"></i>
+                    </button>
+                    <div class="faq-answer mt-4 text-gray-600 hidden">
+                        <p>En Côte d'Ivoire, la carte grise est valide à vie pour les véhicules particuliers. Cependant, elle doit être mise à jour en cas de changement de propriétaire, d'adresse ou de caractéristiques du véhicule.</p>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <button class="faq-question flex justify-between items-center w-full text-left font-bold text-gray-800">
+                        <span>Comment puis-je suivre l'avancement de mon dossier ?</span>
+                        <i class="fas fa-chevron-down text-blue-600"></i>
+                    </button>
+                    <div class="faq-answer mt-4 text-gray-600 hidden">
+                        <p>Nous attribuons un conseiller dédié à chaque client qui vous informera régulièrement de l'avancement de votre dossier par téléphone, WhatsApp ou email selon votre préférence.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-8">
+                <p class="text-gray-600">Vous avez d'autres questions ? <a href="#contact" class="text-blue-600 font-medium hover:text-blue-800">Contactez-nous</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-blue-800 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Prêt à immatriculer votre véhicule ?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Contactez-nous dès aujourd'hui pour un service rapide et professionnel</p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#contact" class="bg-white hover:bg-gray-100 text-blue-800 font-bold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105 flex items-center justify-center">
+                    <i class="fas fa-envelope mr-2"></i> Envoyer un message
+                </a>
+                <a href="tel:+225 07 69 05 94 67 / 05 02 66 74 03" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-lg transition duration-300 transform hover:scale-105 flex items-center justify-center">
+                    <i class="fas fa-phone-alt mr-2"></i> Appeler maintenant
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/2 bg-gray-50 p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-blue-800 mb-6">Envoyez-nous un message</h3>
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Nom complet *</label>
+                            <input type="text" id="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Email *</label>
+                            <input type="email" id="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-gray-700 font-medium mb-2">Téléphone *</label>
+                            <input type="tel" id="phone" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                        </div>
+                        <div>
+                            <label for="service" class="block text-gray-700 font-medium mb-2">Service intéressé *</label>
+                            <select id="service" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Sélectionnez un service</option>
+                                <option value="voiture">Immatriculation Voiture</option>
+                                <option value="moto">Immatriculation Moto</option>
+                                <option value="transfert">Changement de Propriétaire</option>
+                                <option value="autre">Autre demande</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Message *</label>
+                            <textarea id="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition duration-300 flex items-center justify-center">
+                            <i class="fas fa-paper-plane mr-2"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg mb-8">
+                        <h3 class="text-2xl font-bold text-blue-800 mb-6">Nos coordonnées</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-map-marker-alt text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Adresse</h4>
+                                    <p class="text-gray-600">Rue des Entrepreneurs, Cocody<br>Abidjan, Côte d'Ivoire</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-phone-alt text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Téléphone</h4>
+                                    <p class="text-gray-600">+225 07 69 05 94 67</p>
+                                    <p class="text-gray-600">+225 05 02 66 74 03</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Email</h4>
+                                    <p class="text-gray-600">immatlogis@gmail.com</p>
+                                    <p class="text-gray-600">immatlogis@gmail.com</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-clock text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-gray-800">Heures d'ouverture</h4>
+                                    <p class="text-gray-600">Lundi - Vendredi: 8h00 - 17h00</p>
+                                    <p class="text-gray-600">Samedi: 9h00 - 13h00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold text-blue-800 mb-6">Localisation</h3>
+                        <div class="aspect-w-16 aspect-h-9">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3970.786272621296!2d-4.008903924687195!3d5.32085749474416!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1eb9ccc5e349d%3A0x60ac81e9cc5a054d!2sAbidjan%2C%20C%C3%B4te%20d&#39;Ivoire!5e0!3m2!1sfr!2sfr!4v1689872345678!5m2!1sfr!2sfr" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <div class="bg-blue-600 text-white p-2 rounded-lg mr-3">
+                            <i class="fas fa-car text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">IMMAT-LOGIS CI</h3>
+                    </div>
+                    <p class="mb-4">Votre partenaire de confiance pour l'immatriculation de vos véhicules et motos en Côte d'Ivoire.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-blue-300 transition"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="hover:text-blue-300 transition"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" class="hover:text-blue-300 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-blue-300 transition"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="hover:text-blue-300 transition">Immatriculation Voiture</a></li>
+                        <li><a href="#" class="hover:text-blue-300 transition">Immatriculation Moto</a></li>
+                        <li><a href="#" class="hover:text-blue-300 transition">Changement Propriétaire</a></li>
+                        <li><a href="#" class="hover:text-blue-300 transition">Certificat de Conformité</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Liens utiles</h3>
+                    <ul class="space-y-2">
+                        <li><a href="#accueil" class="hover:text-blue-300 transition">Accueil</a></li>
+                        <li><a href="#services" class="hover:text-blue-300 transition">Services</a></li>
+                        <li><a href="#avantages" class="hover:text-blue-300 transition">Avantages</a></li>
+                        <li><a href="#tarifs" class="hover:text-blue-300 transition">Tarifs</a></li>
+                        <li><a href="#contact" class="hover:text-blue-300 transition">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Newsletter</h3>
+                    <p class="mb-4">Abonnez-vous pour recevoir nos actualités et conseils.</p>
+                    <form class="flex">
+                        <input type="email" placeholder="Votre email" class="px-4 py-2 w-full rounded-l-lg focus:outline-none text-gray-800">
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 px-4 py-2 rounded-r-lg">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="border-t border-blue-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p>&copy; 2023 IMMAT-LOGIS. Tous droits réservés.</p>
+                <div class="flex space-x-4 mt-4 md:mt-0">
+                    <a href="#" class="hover:text-blue-300 transition">Mentions légales</a>
+                    <a href="#" class="hover:text-blue-300 transition">Politique de confidentialité</a>
+                    <a href="#" class="hover:text-blue-300 transition">Conditions générales</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/2250769059467" class="fixed bottom-8 right-8 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition z-50">
+        <i class="fab fa-whatsapp text-2xl"></i>
+    </a>
+
+    <!-- Back to top button -->
+    <button id="back-to-top" class="hidden fixed bottom-24 right-8 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition z-50">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // FAQ accordion
+        const faqQuestions = document.querySelectorAll('.faq-question');
+        
+        faqQuestions.forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                const icon = question.querySelector('i');
+                
+                // Toggle answer visibility
+                answer.classList.toggle('hidden');
+                
+                // Rotate icon
+                if (answer.classList.contains('hidden')) {
+                    icon.classList.remove('fa-chevron-up');
+                    icon.classList.add('fa-chevron-down');
+                } else {
+                    icon.classList.remove('fa-chevron-down');
+                    icon.classList.add('fa-chevron-up');
+                }
+            });
+        });
+        
+        // Contact form submission
+        const contactForm = document.getElementById('contact-form');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would typically send the data to a server
+            console.log({name, email, phone, service, message});
+            
+            // Show success message
+            alert('Merci pour votre message, ' + name + '! Nous vous contacterons bientôt concernant votre demande de ' + service + '.');
+            
+            // Reset form
+            contactForm.reset();
+        });
+        
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                }
+            });
+        });
+    </script>
+   </body>
+</html>
